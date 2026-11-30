@@ -19,8 +19,8 @@
 
 <br>
 
-[![GitHub Stars](https://img.shields.io/github/stars/Raphafz/FinControl?style=social)](https://github.com/Raphafz/FinControl/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/Raphafz/FinControl?style=social)](https://github.com/Raphafz/FinControl/network)
+[![GitHub Stars](https://img.shields.io/github/stars/EduardoPCarvalho/FinControl?style=social)](https://github.com/EduardoPCarvalho/FinControl/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/EduardoPCarvalho/FinControl?style=social)](https://github.com/EduardoPCarvalho/FinControl/network)
 [![Status](https://img.shields.io/badge/Status-🚀_Produção-brightgreen?style=flat-square)](#)
 [![Licença](https://img.shields.io/badge/Licença-MIT-blue?style=flat-square)](LICENSE)
 
@@ -82,7 +82,7 @@ Agora cole os comandos abaixo e aperte Enter:
 
 ```bash
 # Baixa o código do projeto para a sua máquina
-git clone https://github.com/Raphafz/FinControl.git
+git clone https://github.com/EduardoPCarvalho/FinControl.git
 
 # Entra na pasta do projeto
 cd fincontrol
@@ -610,7 +610,7 @@ O FinControl é um **projeto acadêmico**, desenvolvido em **grupo** como parte 
 Por se tratar de um trabalho com finalidade educacional, o sistema não se destina ao uso em produção sem uma revisão adicional de segurança e infraestrutura.
 
 
-[![GitHub Stars](https://img.shields.io/github/stars/Raphafz/FinControl?style=social)](https://github.com/Raphafz/FinControl/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/Raphafz/FinControl?style=social)](https://github.com/Raphafz/FinControl/network)
+[![GitHub Stars](https://img.shields.io/github/stars/EduardoPCarvalho/FinControl?style=social)](https://github.com/EduardoPCarvalho/FinControl/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/EduardoPCarvalho/FinControl?style=social)](https://github.com/EduardoPCarvalho/FinControl/network)
 
 </div>
